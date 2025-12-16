@@ -30,6 +30,7 @@ public class StudentManager {
         } else {
             System.out.println("Invalid choice. Please try again.");
         }
+        mainMenu();
     }
 
     public void addStudent() {
